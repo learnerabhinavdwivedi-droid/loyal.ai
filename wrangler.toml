@@ -1,0 +1,24 @@
+name = "loyal-ai"
+main = ".open-next/worker.js"
+compatibility_date = "2024-09-23"
+compatibility_flags = ["nodejs_compat"]
+
+[[d1_databases]]
+binding = "DB"
+database_name = "loyal-ai-db"
+database_id = "a071261c-19d2-4c06-b740-7e7166dd206e"
+
+[[kv_namespaces]]
+binding = "RATE_LIMIT"
+id = "1504f0452b4649f4aeaed9be5be39f39"
+
+[[kv_namespaces]]
+binding = "FIRM_CACHE"
+id = "1504f0452b4649f4aeaed9be5be39f39"
+
+[[r2_buckets]]
+binding = "OFFERS_BUCKET"
+bucket_name = "loyal-ai-offers"
+
+[vars]
+NEXT_PUBLIC_APP_URL = "http://localhost:3000"
